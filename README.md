@@ -154,7 +154,7 @@
   <tr>
     <td width="50%" valign="top">
 
-### 📚 Study Co-Pilot AI
+###🧠 CausalCPM
 RAG-based study assistant that turns any document into an interactive tutor — ask questions, get instant answers from your own notes.
 
 `Python` `LangChain` `FastAPI` `LLM`
