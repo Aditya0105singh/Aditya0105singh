@@ -142,68 +142,6 @@
 </tr>
 </table>
 
----
-
-## 🛠️ &nbsp; Currently Working On
-
-<div align="center">
-  <img src="https://img.shields.io/badge/Status-Actively_Building-00D9FF?style=for-the-badge&labelColor=0D1117" />
-</div>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-
-###🧠 CausalCPM
-RAG-based study assistant that turns any document into an interactive tutor — ask questions, get instant answers from your own notes.
-
-`Python` `LangChain` `FastAPI` `LLM`
-
-[![Repo](https://img.shields.io/badge/View_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Aditya0105singh/Study-co-pilot-AI)
-
-</td>
-    <td width="50%" valign="top">
-
-### 🏥 E-Clinic Dashboard
-Full-stack healthcare dashboard with real-time patient tracking, appointment management &amp; admin analytics. Deployed to production.
-
-`TypeScript` `React` `Node.js` `Vite`
-
-[![Repo](https://img.shields.io/badge/View_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Aditya0105singh/ECLINIC-DASHBOARD)
-
-</td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-
-### 💸 Expense Manager Bot
-WhatsApp bot that tracks your expenses through chat — message it like a friend and it logs everything automatically.
-
-`Python` `WhatsApp API` `MongoDB` `Flask`
-
-[![Repo](https://img.shields.io/badge/View_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Aditya0105singh/expense-manager-whatsapp-bot)
-
-</td>
-    <td width="50%" valign="top">
-
-### 🏠 Airbnb Clone
-A scalable Airbnb-style booking backend built with Spring Boot — containerized with Docker and structured with clean controller mappings.
-
-`Java` `Spring Boot` `Docker` `Maven`
-
-[![Repo](https://img.shields.io/badge/View_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Aditya0105singh/airbnb-repo)
-
-</td>
-  </tr>
-</table>
-
-<div align="center">
-  <a href="https://github.com/Aditya0105singh?tab=repositories">
-    <img src="https://img.shields.io/badge/✨_See_All_Projects-302b63?style=for-the-badge&logoColor=white" />
-  </a>
-</div>
-
----
 
 ## 📊 &nbsp; GitHub at a Glance
 
