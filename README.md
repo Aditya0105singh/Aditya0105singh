@@ -115,48 +115,7 @@ Benchmarked 5 architectures on **HAM10000** (10k+ dermoscopic images); **Swin Tr
 
 ## ⚡ Tech Stack
 
-<table>
-<tr>
-<td width="25%"><b>Languages & Frameworks</b></td>
-<td>
-<img src="https://skillicons.dev/icons?i=py,cpp,js,ts,fastapi,react,nextjs&theme=dark" /><br/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" />
-</td>
-</tr>
-<tr>
-<td><b>AI / ML</b></td>
-<td>
-<img src="https://skillicons.dev/icons?i=tensorflow,sklearn&theme=dark" /><br/>
-<img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white" />
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
-<img src="https://img.shields.io/badge/SHAP-FF0D57?style=flat-square" />
-<img src="https://img.shields.io/badge/Agentic_AI-7B2FF7?style=flat-square" />
-<img src="https://img.shields.io/badge/RAG-00D9FF?style=flat-square&logoColor=black" />
-<img src="https://img.shields.io/badge/NLP-2ea043?style=flat-square" />
-<img src="https://img.shields.io/badge/Deep_Learning-FF6F00?style=flat-square" />
-<img src="https://img.shields.io/badge/Explainable_AI-8957e5?style=flat-square" />
-</td>
-</tr>
-<tr>
-<td><b>Data & Visualization</b></td>
-<td>
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
-<img src="https://img.shields.io/badge/PM4Py-3B82F6?style=flat-square" />
-<img src="https://img.shields.io/badge/ETL_Pipelines-555555?style=flat-square" />
-</td>
-</tr>
-<tr>
-<td><b>Databases & Tools</b></td>
-<td>
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,docker,githubactions,vercel,git&theme=dark" /><br/>
-<img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square" />
-<img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black" />
-<img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" />
-</td>
-</tr>
-</table>
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg" /><img width="100%" src="assets/stack-dark.svg" alt="Tech stack: Python, C++, JavaScript, TypeScript, SQL, FastAPI, React, Next.js, TensorFlow, Keras, scikit-learn, LangGraph, Pandas, NumPy, Power BI, PostgreSQL, MongoDB, Redis, Qdrant, Docker, GitHub Actions, Vercel, Render, Git, Claude Code" /></picture></p>
 
 ---
 
