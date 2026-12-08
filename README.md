@@ -8,7 +8,7 @@
 <!-- TERMINAL INTRO -->
 <div align="center">
 <a href="https://github.com/Aditya0105singh">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&multiline=false&width=700&lines=%24+whoami;Aditya+Singh+%E2%80%94+Full+Stack+%2B+AI+Engineer;%24+ls+skills%2F;TypeScript+%7C+Python+%7C+React+%7C+Node+%7C+ML%2FAI;%24+cat+mission.txt;Building+things+that+matter+%F0%9F%9A%80;%24+./run+creativity.sh;Loading+something+awesome..." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&multiline=false&width=700&lines=%24+whoami;Aditya+Singh+%7C+Full+Stack+%2B+AI+Engineer;%24+ls+skills%2F;TypeScript+%7C+Python+%7C+React+%7C+Node+%7C+ML%2FAI;%24+cat+mission.txt;Building+things+that+matter+%F0%9F%9A%80;%24+./run+creativity.sh;Loading+something+awesome..." />
 </a>
 </div>
 
@@ -40,7 +40,7 @@
 
 <p align="center">
 I'm a <b>Full Stack + AI Engineer</b> and B.Tech CSE (AI &amp; ML) student at <b>Manipal University Jaipur</b> ('27).<br/>
-I build <b>agentic AI systems, production RAG pipelines and full-stack platforms</b> — and I like to ship them, measure them and win with them.
+I build <b>agentic AI systems, production RAG pipelines and full-stack platforms</b>, and I like to ship them, measure them and win with them.
 </p>
 
 <div align="center">
@@ -61,14 +61,14 @@ I build <b>agentic AI systems, production RAG pipelines and full-stack platforms
 **Software Engineering Intern**<br/>
 <sub>Grids Apps LLC · Remote · May – Aug 2026</sub>
 
-Built and deployed a **19-route dental clinic platform** — booking, protected patient portal with Bearer auth, invoices and rewards.
+Built and deployed a **19-route dental clinic platform**: booking, protected patient portal with Bearer auth, invoices and rewards.
 
 `React` `TanStack Router` `Tailwind v4` `Laravel` `SQL`
 
 </td>
 <td width="50%" valign="top">
 
-**Research Intern — Deep Learning & CV**<br/>
+**Research Intern, Deep Learning & CV**<br/>
 <sub>IIIT Allahabad · Hybrid · May – Jul 2025</sub>
 
 Benchmarked 5 architectures on **HAM10000** (10k+ dermoscopic images); **Swin Transformer hit 97.15% accuracy** with 5-fold CV.
@@ -83,9 +83,9 @@ Benchmarked 5 architectures on **HAM10000** (10k+ dermoscopic images); **Swin Tr
 
 | | |
 |:--|:--|
-| 🥇 **1st Place** — Pixel to Product Hackathon | 🥈 **2nd Place** — HPE SYNERGY 2026 Hackathon (₹30K) |
-| 🥉 **2nd Runner-Up** — Ensylon AIOps Hackathon 2026 (₹25K) | 🥈 **2nd Place** — MIT Research Conclave 2026 (₹12K) |
-| 🎓 **General Secretary** — Student Research Forum, MUJ | 📜 Microsoft **AI-900** · NPTEL Elite (Deep Learning, IIT Ropar) |
+| 🥇 **1st Place**: Pixel to Product Hackathon | 🥈 **2nd Place**: HPE SYNERGY 2026 Hackathon (₹30K) |
+| 🥉 **2nd Runner-Up**: Ensylon AIOps Hackathon 2026 (₹25K) | 🥈 **2nd Place**: MIT Research Conclave 2026 (₹12K) |
+| 🎓 **General Secretary**: Student Research Forum, MUJ | 📜 Microsoft **AI-900** · NPTEL Elite (Deep Learning, IIT Ropar) |
 
 ---
 
