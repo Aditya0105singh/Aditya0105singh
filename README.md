@@ -1,200 +1,175 @@
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:00d9ff&height=210&section=header&text=Aditya%20Singh&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20%2B%20AI%20Engineer%20%E2%80%A2%20Hackathon%20Builder&descSize=18&descAlignY=58" />
+
 <div align="center">
 
-<!-- ANIMATED BANNER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Aditya%20Singh&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Engineer%20%7C%20Builder%20%7C%20Problem%20Solver&descAlignY=60&descAlign=50" />
-
-</div>
-
-<!-- TERMINAL INTRO -->
-<div align="center">
 <a href="https://github.com/Aditya0105singh">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&multiline=false&width=700&lines=%24+whoami;Aditya+Singh+%E2%80%94+Full+Stack+%2B+AI+Engineer;%24+ls+skills%2F;TypeScript+%7C+Python+%7C+React+%7C+Node+%7C+ML%2FAI;%24+cat+mission.txt;Building+things+that+matter+%F0%9F%9A%80;%24+./run+creativity.sh;Loading+something+awesome..." />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=640&lines=I+build+AI+products+that+actually+ship;RAG+pipelines+%E2%80%A2+Multi-agent+systems+%E2%80%A2+LLM+apps;Full-stack%3A+Next.js+%2B+FastAPI+%2B+PostgreSQL;%F0%9F%8F%86+2nd+place+%E2%80%94+Pixel+to+Product+Hackathon" alt="Typing intro" />
 </a>
-</div>
 
 <br/>
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Aditya0105singh&label=Profile+Views&color=0D1117&style=for-the-badge&labelColor=0D1117" />
-  &nbsp;
-  <img src="https://img.shields.io/github/followers/Aditya0105singh?label=Followers&style=for-the-badge&color=0D1117&labelColor=0D1117&logo=github" />
-</div>
+<a href="https://aditya-portfolio-kcsa.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge&logo=vercel&logoColor=black" /></a>
+<a href="https://www.linkedin.com/in/aditya17-singh"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://x.com/AdityaSing95574"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
+<a href="mailto:adityasingh01517@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
-<br/>
+<img src="https://img.shields.io/badge/Open_to-Internships_%26_SDE%2FAI_roles-2ea043?style=flat-square&labelColor=0d1117" />
+<img src="https://komarev.com/ghpvc/?username=Aditya0105singh&label=views&color=00d9ff&style=flat-square" />
+
+</div>
 
 ---
 
-<div align="center">
+## 👨‍💻 About me
 
-<img src="https://img.shields.io/badge/🟢_Open_to-Internships_%26_Opportunities-2ea043?style=for-the-badge&labelColor=0f0c29" />
+```ts
+const aditya = {
+  role:       "Full Stack + AI Engineer",
+  location:   "India 🇮🇳",
+  building:   ["RAG systems", "multi-agent simulations", "LLM-powered SaaS"],
+  stack:      ["TypeScript", "Python", "Next.js", "FastAPI", "LangGraph"],
+  learning:   ["System Design", "LLM evals", "scalable backends"],
+  dailyHabit: "DSA in C++ & Java",
+  funFact:    "Ships hackathon MVPs in < 36 hours ⚡",
+};
+```
 
-</div>
+---
 
-## 👋 About Me
-
-<div align="center">
-
-<img width="420" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" />
-
-</div>
-
-> 🧠 I’m a **Full Stack + AI Engineer** who turns ideas into real, working products — from RAG chatbots to production-grade dashboards. I love clean code, fast shipping, and solving hard problems.
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-
-🔭 **Currently building**<br/>AI-powered apps — RAG chatbots & smart dashboards
-
-💻 **Full-stack craft**<br/>Clean experiences with the MERN stack & TypeScript
-
-🤝 **Open to collaborate**<br/>Research-driven ML/AI & open-source projects
-
-</td>
-<td width="50%" valign="top">
-
-🌱 **Going deep into**<br/>Machine Learning, Deep Learning & LLM applications
-
-⚔️ **Sharpening daily**<br/>DSA every single day in C++ & Java
-
-📚 **Learning now**<br/>LLMs, System Design & scalable architecture
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/📍_Based_in-India-00D9FF?style=flat-square&labelColor=0f0c29" />
-<img src="https://img.shields.io/badge/🎯_Focus-Full_Stack_%2B_AI-7B2FF7?style=flat-square&labelColor=0f0c29" />
-<img src="https://img.shields.io/badge/☕_Fuel-Coffee_%2B_Curiosity-FF2E97?style=flat-square&labelColor=0f0c29" />
-
-</div>
-
-<p align="center"><i>💡 Superpower: turning coffee into production-ready code — and I debug at 2AM and call it meditation.</i></p>
-
-## ⚡ &nbsp; Tech Stack
+## 🚀 Featured projects
 
 <table>
 <tr>
-<th>Category</th>
-<th>Tech Stack</th>
-</tr>
-<tr>
-<td><b>Languages</b></td>
-<td>
+<td width="50%" valign="top">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+### 🎓 [Study Copilot AI](https://github.com/Aditya0105singh/Study-co-pilot-AI)
+🏆 **2nd place — Pixel to Product Hackathon**<br/>
+RAG study assistant with a dual-LLM router (Groq Llama 3 for speed, Gemini for depth). Turns any PDF into quizzes, flashcards and interview practice.
+
+`Python` `RAG` `Groq` `Gemini` `Streamlit`<br/>
+[**Live demo →**](https://study-co-pilot-ai-9hqbmaev2ha7r3vqkmyvfv.streamlit.app/)
+
+</td>
+<td width="50%" valign="top">
+
+### 🌊 [Resqnet](https://github.com/Aditya0105singh/Resqnet-AI)
+**Code-E-Manipal 2.0**<br/>
+Multi-agent flood-rescue digital twin where boats, shelters and roads negotiate in real time — on real Kerala OpenStreetMap roads and terrain.
+
+`Python` `Multi-agent` `Simulation` `OSM`
 
 </td>
 </tr>
 <tr>
-<td><b>Frontend</b></td>
-<td>
+<td width="50%" valign="top">
 
-![Next JS](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+### 🔗 [CHAINIQ](https://github.com/Aditya0105singh/CHAINIQ-supply-chain)
+Enterprise AI supply-chain operating system — a decision platform, not a dashboard. CI pipeline, deployed API and frontend.
+
+`TypeScript` `FastAPI` `AI` `CI/CD`<br/>
+[**Live demo →**](https://chainiq-supply-chain-amber.vercel.app)
+
+</td>
+<td width="50%" valign="top">
+
+### 🧭 [Adaptive RAG](https://github.com/Aditya0105singh/Adaptive-RAG---knowledge-retrieval)
+RAG with LLM intent routing: local Qdrant retrieval, live web search (Tavily) or direct reasoning — streamed token-by-token over SSE.
+
+`FastAPI` `LangGraph` `Qdrant` `SSE`
 
 </td>
 </tr>
 <tr>
-<td><b>Backend</b></td>
-<td>
+<td width="50%" valign="top">
 
-![Node JS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express JS](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+### 🛡️ [FinGuard](https://github.com/Aditya0105singh/FinGuard-Real-Time-Fraud-Detection-Risk-Analytics-Platform)
+Real-time credit-card fraud detection with XGBoost, SHAP explanations for every decision and a 6-page analytics dashboard.
+
+`XGBoost` `SHAP` `FastAPI` `Streamlit`
+
+</td>
+<td width="50%" valign="top">
+
+### 💞 [AI Matchmaker](https://github.com/Aditya0105singh/AI-matchmaker)
+Internal CRM for a matchmaking agency: 9-dimension weighted compatibility scoring, AI match explanations and a copilot.
+
+`Next.js` `TypeScript` `Groq`<br/>
+[**Live demo →**](https://ai-matchmaker-eight.vercel.app)
 
 </td>
 </tr>
 <tr>
-<td><b>AI / ML</b></td>
-<td>
+<td width="50%" valign="top">
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+### ⚡ [Synapse](https://github.com/Aditya0105singh/SYNAPSE---DEVOPS)
+Real-time DevOps incident command center streaming health events, logs, alerts and traces over WebSocket — smooth at thousands of events/min.
+
+`React` `TypeScript` `WebSocket`
 
 </td>
-</tr>
-<tr>
-<td><b>Tools</b></td>
-<td>
+<td width="50%" valign="top">
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+### 💬 [Expense WhatsApp Bot](https://github.com/Aditya0105singh/expense-manager-whatsapp-bot)
+Log and query expenses in plain chat — LLM intent classification and structured extraction over WhatsApp.
+
+`Flask` `LangGraph` `Twilio` `Groq`
 
 </td>
 </tr>
 </table>
 
+<p align="center"><a href="https://github.com/Aditya0105singh?tab=repositories"><b>See all repositories →</b></a></p>
 
-## 📊 &nbsp; GitHub at a Glance
+---
+
+## 🛠️ Tech stack
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Aditya0105singh&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=ffffff&count_private=true" />
-  &nbsp;&nbsp;
-  <img height="180" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Aditya0105singh&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=ffffff&langs_count=8" />
-</div>
 
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=ts,js,py,cpp,java&theme=dark" />
+
+**Frontend**<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css&theme=dark" />
+
+**Backend & data**<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,spring,postgres,mongodb&theme=dark" />
+
+**AI / ML**<br/>
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv&theme=dark" />
 <br/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
+<img src="https://img.shields.io/badge/Groq-F55036?style=flat-square" />
+<img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
 
-<div align="center">
-  <img width="70%" src="https://github-readme-streak-stats.herokuapp.com?user=Aditya0105singh&theme=radical&hide_border=true&background=0D1117&fire=00D9FF&ring=00D9FF&currStreakLabel=00D9FF" />
-</div>
+**Tools & cloud**<br/>
+<img src="https://skillicons.dev/icons?i=git,github,docker,vercel,postman,vscode&theme=dark" />
 
-<br/>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" />
-    <img alt="contribution snake animation" src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" />
-  </picture>
 </div>
 
 ---
 
-## 🌐 &nbsp; Let's Connect & Build Together
+## 📊 GitHub stats
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aditya17-singh)
-[![Twitter](https://img.shields.io/badge/Twitter-%23000000.svg?style=for-the-badge&logo=X&logoColor=white)](https://x.com/AdityaSing95574)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adityasingh01517@gmail.com)
+<img width="100%" src="https://raw.githubusercontent.com/Aditya0105singh/Aditya0105singh/main/profile-summary-card-output/tokyonight/0-profile-details.svg" />
+
+<img width="49%" src="https://raw.githubusercontent.com/Aditya0105singh/Aditya0105singh/main/profile-summary-card-output/tokyonight/3-stats.svg" />
+<img width="49%" src="https://raw.githubusercontent.com/Aditya0105singh/Aditya0105singh/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" />
+
+<img width="80%" src="https://streak-stats.demolab.com?user=Aditya0105singh&hide_border=true&background=0d1117&ring=00d9ff&fire=00d9ff&currStreakLabel=00d9ff&sideLabels=c9d1d9&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aditya0105singh/Aditya0105singh/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Aditya0105singh/Aditya0105singh/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Aditya0105singh/Aditya0105singh/output/github-snake-dark.svg" />
+</picture>
 
 </div>
 
-<br/>
-
----
-
-<div align="center">
-
-### 💬 &nbsp; Random Dev Quote
-  
-[![Readme Quotes](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)](https://github.com/piyushsuthar/github-readme-quotes)
-
-</div>
-
-<br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" />
-
-<div align="center">
-  <sub>⚡ Built with curiosity, caffeine & chaos — by <a href="https://github.com/Aditya0105singh"><b>Aditya Singh</b></a></sub>
-</div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00d9ff,50:302b63,100:0f0c29&height=110&section=footer" />
