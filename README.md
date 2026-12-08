@@ -93,15 +93,13 @@ Benchmarked 5 architectures on **HAM10000** (10k+ dermoscopic images); **Swin Tr
 
 <p align="center">
 <a href="https://github.com/Aditya0105singh/HPE--HACKATHON-ALERT-CORRELATION-DEDUPLICATION"><picture><source media="(prefers-color-scheme: light)" srcset="assets/p-alertlens-light.svg" /><img width="49%" src="assets/p-alertlens-dark.svg" alt="AlertLens" /></picture></a>
-<a href="https://github.com/Aditya0105singh/CHAINIQ-supply-chain"><picture><source media="(prefers-color-scheme: light)" srcset="assets/p-chainiq-light.svg" /><img width="49%" src="assets/p-chainiq-dark.svg" alt="CHAINIQ" /></picture></a>
-</p>
-<p align="center">
-<a href="https://github.com/Aditya0105singh/Adaptive-RAG---knowledge-retrieval"><picture><source media="(prefers-color-scheme: light)" srcset="assets/p-adaptive-rag-light.svg" /><img width="49%" src="assets/p-adaptive-rag-dark.svg" alt="Adaptive RAG" /></picture></a>
 <a href="https://github.com/Aditya0105singh/CAUSALOCPM-NEW"><picture><source media="(prefers-color-scheme: light)" srcset="assets/p-causalocpm-light.svg" /><img width="49%" src="assets/p-causalocpm-dark.svg" alt="CausalOCPM" /></picture></a>
 </p>
 <p align="center">
-<a href="https://github.com/Aditya0105singh/expense-manager-whatsapp-bot"><picture><source media="(prefers-color-scheme: light)" srcset="assets/p-expense-light.svg" /><img width="49%" src="assets/p-expense-dark.svg" alt="Conversational Expense Tracker" /></picture></a>
-<a href="https://github.com/Aditya0105singh/skin-cancer--deep-learning"><picture><source media="(prefers-color-scheme: light)" srcset="assets/p-skin-light.svg" /><img width="49%" src="assets/p-skin-dark.svg" alt="Skin Lesion AI" /></picture></a>
+<a href="https://github.com/Aditya0105singh/CHAINIQ-supply-chain"><picture><source media="(prefers-color-scheme: light)" srcset="assets/r-chainiq-light.svg" /><img width="98%" src="assets/r-chainiq-dark.svg" alt="CHAINIQ" /></picture></a>
+<a href="https://github.com/Aditya0105singh/Adaptive-RAG---knowledge-retrieval"><picture><source media="(prefers-color-scheme: light)" srcset="assets/r-adaptive-rag-light.svg" /><img width="98%" src="assets/r-adaptive-rag-dark.svg" alt="Adaptive RAG" /></picture></a>
+<a href="https://github.com/Aditya0105singh/expense-manager-whatsapp-bot"><picture><source media="(prefers-color-scheme: light)" srcset="assets/r-expense-light.svg" /><img width="98%" src="assets/r-expense-dark.svg" alt="Conversational Expense Tracker" /></picture></a>
+<a href="https://github.com/Aditya0105singh/skin-cancer--deep-learning"><picture><source media="(prefers-color-scheme: light)" srcset="assets/r-skin-light.svg" /><img width="98%" src="assets/r-skin-dark.svg" alt="Skin Lesion AI" /></picture></a>
 </p>
 
 <p align="center">
