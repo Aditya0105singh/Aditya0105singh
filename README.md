@@ -45,121 +45,51 @@ I build <b>agentic AI systems, production RAG pipelines and full-stack platforms
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/🏆_Hackathon_Wins-4x-FFD700?style=for-the-badge&labelColor=0f0c29" />
 <img src="https://img.shields.io/badge/📄_Published-SSIC_2025-00D9FF?style=for-the-badge&labelColor=0f0c29" />
-<img src="https://img.shields.io/badge/🎖️_Student_Excellence_Award-4x-7B2FF7?style=for-the-badge&labelColor=0f0c29" />
 <img src="https://img.shields.io/badge/💻_LeetCode-150%2B_solved-FFA116?style=for-the-badge&labelColor=0f0c29" />
 
 </div>
 
 ### 💼 Experience
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
+<p align="center"><img width="100%" src="assets/experience.svg" alt="Experience: Software Engineering Intern at Grids Apps LLC; Research Intern at IIIT Allahabad" /></p>
 
-**Software Engineering Intern**<br/>
-<sub>Grids Apps LLC · Remote · May – Aug 2026</sub>
+### 🏆 Hackathon Wins
 
-Built and deployed a **19-route dental clinic platform** — booking, protected patient portal with Bearer auth, invoices and rewards.
+<p align="center"><img width="100%" src="assets/trophies.svg" alt="1st Pixel to Product, 2nd HPE SYNERGY 2026, 2nd Runner-Up Ensylon AIOps 2026, 2nd MIT Research Conclave 2026" /></p>
 
-`React` `TanStack Router` `Tailwind v4` `Laravel` `SQL`
-
-</td>
-<td width="50%" valign="top">
-
-**Research Intern — Deep Learning & CV**<br/>
-<sub>IIIT Allahabad · Hybrid · May – Jul 2025</sub>
-
-Benchmarked 5 architectures on **HAM10000** (10k+ dermoscopic images); **Swin Transformer hit 97.15% accuracy** with 5-fold CV.
-
-`TensorFlow` `Keras` `Swin` `ConvNeXt`
-
-</td>
-</tr>
-</table>
-
-### 🏆 Achievements
-
-| | |
-|:--|:--|
-| 🥇 **1st Place** — Pixel to Product Hackathon | 🥈 **2nd Place** — HPE SYNERGY 2026 Hackathon (₹30K) |
-| 🥉 **2nd Runner-Up** — Ensylon AIOps Hackathon 2026 (₹25K) | 🥈 **2nd Place** — MIT Research Conclave 2026 (₹12K) |
-| 🎓 **General Secretary** — Student Research Forum, MUJ | 📜 Microsoft **AI-900** · NPTEL Elite (Deep Learning, IIT Ropar) |
+<p align="center">
+<img src="https://img.shields.io/badge/General_Secretary-Student_Research_Forum-7B2FF7?style=flat-square&labelColor=0f0c29" />
+<img src="https://img.shields.io/badge/Student_Excellence_Award-4x-00D9FF?style=flat-square&labelColor=0f0c29" />
+<img src="https://img.shields.io/badge/Microsoft-AI--900-0078D4?style=flat-square&labelColor=0f0c29" />
+<img src="https://img.shields.io/badge/NPTEL_Elite-Deep_Learning-FF6F00?style=flat-square&labelColor=0f0c29" />
+</p>
 
 ---
 
 ## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<p align="center">
+<a href="https://github.com/Aditya0105singh/HPE--HACKATHON-ALERT-CORRELATION-DEDUPLICATION"><img width="49%" src="assets/alertlens.svg" alt="AlertLens" /></a>
+<a href="https://github.com/Aditya0105singh/CHAINIQ-supply-chain"><img width="49%" src="assets/chainiq.svg" alt="CHAINIQ" /></a>
+</p>
+<p align="center">
+<a href="https://github.com/Aditya0105singh/Adaptive-RAG---knowledge-retrieval"><img width="49%" src="assets/adaptive-rag.svg" alt="Adaptive RAG" /></a>
+<a href="https://github.com/Aditya0105singh/CAUSALOCPM-NEW"><img width="49%" src="assets/causalocpm.svg" alt="CausalOCPM" /></a>
+</p>
+<p align="center">
+<a href="https://github.com/Aditya0105singh/expense-manager-whatsapp-bot"><img width="49%" src="assets/expense-tracker.svg" alt="Conversational Expense Tracker" /></a>
+<a href="https://github.com/Aditya0105singh/skin-cancer--deep-learning"><img width="49%" src="assets/skin-lesion.svg" alt="Skin Lesion AI" /></a>
+</p>
 
-### 🔍 [AlertLens](https://github.com/Aditya0105singh/HPE--HACKATHON-ALERT-CORRELATION-DEDUPLICATION)
-🥈 **2nd Place — HPE SYNERGY 2026** (led Team SpaceX)
-
-Real-time alert correlation engine: TF-IDF + time-windowed DBSCAN collapses hundreds of raw alerts into root-caused incidents. Explainable risk scoring, Alert DNA matching and a multi-provider AI copilot.
-
-**91.7%** incident detection · **91.4%** cluster purity
-
-`Python` `FastAPI` `scikit-learn` `React` `Groq`<br/>
-[**Live →**](https://hpe-hackathon-alert-correlation-ded-eta.vercel.app)
-
-</td>
-<td width="50%" valign="top">
-
-### 🔗 [CHAINIQ](https://github.com/Aditya0105singh/CHAINIQ-supply-chain)
-Agentic AI supply-chain platform
-
-7 LangGraph agents (forecasting, inventory, supplier risk, reporting) give SHAP-explained, human-approved recommendations. 9 production modules, JWT-secured APIs, Power BI reports.
-
-**87.5%** forecast accuracy on M5 (Walmart)
-
-`React` `FastAPI` `PostgreSQL` `LangGraph` `LightGBM` `Docker`<br/>
-[**Live →**](https://chainiq-supply-chain-amber.vercel.app)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🧭 [Adaptive RAG](https://github.com/Aditya0105singh/Adaptive-RAG---knowledge-retrieval)
-Production RAG with smart routing
-
-LangGraph tri-routing (documents, web search, direct LLM), multi-provider fallback (Groq → Gemini → Cerebras → Cohere) with mid-stream SSE recovery.
-
-**+14%** context precision · **+7%** faithfulness vs naive RAG (RAGAS)
-
-`FastAPI` `LangGraph` `Qdrant` `Llama 3.3 70B` `Cohere`<br/>
-[**Live →**](https://adaptive-rag---knowledge-retrieval-3lzqznfonuduremjxvis7x.streamlit.app)
-
-</td>
-<td width="50%" valign="top">
-
-### 🧪 [CausalOCPM](https://github.com/Aditya0105singh/CAUSALOCPM-NEW)
-🥈 **2nd Place — MIT Research Conclave 2026**
-
-Causal-reasoning console that separates true cause from coincidence in AI decisions, using object-centric process mining + structural causal models. What-If simulator and a Claude-powered copilot.
-
-Exposed confounders inflating correlations by up to **24%**
-
-`Next.js 15` `TypeScript` `Tailwind` `Claude API`<br/>
-[**Live →**](https://causalocpm-new.vercel.app)
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-### 📄 [Conversational Expense Tracker](https://github.com/Aditya0105singh/expense-manager-whatsapp-bot) — *published at SSIC 2025*
-WhatsApp bot with hybrid twin-LLM routing between lightweight and heavyweight models. Co-authored at IIIT Allahabad and peer-reviewed.
-**87% faster** responses · **48% lower** compute cost &nbsp; `Python` `Flask` `LangGraph` `Twilio`
-
-</td>
-</tr>
-</table>
-
-<p align="center"><a href="https://github.com/Aditya0105singh?tab=repositories"><b>See all repositories →</b></a></p>
+<p align="center">
+<b>Live demos:</b>
+<a href="https://hpe-hackathon-alert-correlation-ded-eta.vercel.app">AlertLens</a> ·
+<a href="https://chainiq-supply-chain-amber.vercel.app">CHAINIQ</a> ·
+<a href="https://adaptive-rag---knowledge-retrieval-3lzqznfonuduremjxvis7x.streamlit.app">Adaptive RAG</a> ·
+<a href="https://causalocpm-new.vercel.app">CausalOCPM</a>
+&nbsp;|&nbsp; <a href="https://github.com/Aditya0105singh?tab=repositories"><b>All repositories →</b></a>
+</p>
 
 ---
 
