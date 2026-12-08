@@ -43,133 +43,70 @@ I'm a <b>Full Stack + AI Engineer</b> and B.Tech CSE (AI &amp; ML) student at <b
 I build <b>agentic AI systems, production RAG pipelines and full-stack platforms</b> — and I like to ship them, measure them and win with them.
 </p>
 
-<div align="center">
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/highlights-light.svg" /><img width="100%" src="assets/highlights-dark.svg" alt="4x hackathon wins, ₹77K prize money, 1 peer-reviewed paper, 97.15% research model accuracy" /></picture></p>
 
-<img src="https://img.shields.io/badge/📄_Published-SSIC_2025-00D9FF?style=for-the-badge&labelColor=0f0c29" />
-<img src="https://img.shields.io/badge/💻_LeetCode-150%2B_solved-FFA116?style=for-the-badge&labelColor=0f0c29" />
+<br/>
 
-</div>
+## Experience
 
-### 💼 Experience
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/experience-light.svg" /><img width="100%" src="assets/experience-dark.svg" alt="Software Engineering Intern at Grids Apps LLC (May–Aug 2026); Research Intern at IIIT Allahabad (May–Jul 2025)" /></picture></p>
 
-<p align="center"><img width="100%" src="assets/experience.svg" alt="Experience: Software Engineering Intern at Grids Apps LLC; Research Intern at IIIT Allahabad" /></p>
-
-### 🏆 Hackathon Wins
-
-<p align="center"><img width="100%" src="assets/trophies.svg" alt="1st Pixel to Product, 2nd HPE SYNERGY 2026, 2nd Runner-Up Ensylon AIOps 2026, 2nd MIT Research Conclave 2026" /></p>
+## Featured Projects
 
 <p align="center">
-<img src="https://img.shields.io/badge/General_Secretary-Student_Research_Forum-7B2FF7?style=flat-square&labelColor=0f0c29" />
-<img src="https://img.shields.io/badge/Student_Excellence_Award-4x-00D9FF?style=flat-square&labelColor=0f0c29" />
-<img src="https://img.shields.io/badge/Microsoft-AI--900-0078D4?style=flat-square&labelColor=0f0c29" />
-<img src="https://img.shields.io/badge/NPTEL_Elite-Deep_Learning-FF6F00?style=flat-square&labelColor=0f0c29" />
-</p>
-
----
-
-## 🚀 Featured Projects
-
-<p align="center">
-<a href="https://github.com/Aditya0105singh/HPE--HACKATHON-ALERT-CORRELATION-DEDUPLICATION"><img width="49%" src="assets/alertlens.svg" alt="AlertLens" /></a>
-<a href="https://github.com/Aditya0105singh/CHAINIQ-supply-chain"><img width="49%" src="assets/chainiq.svg" alt="CHAINIQ" /></a>
+<a href="https://github.com/Aditya0105singh/HPE--HACKATHON-ALERT-CORRELATION-DEDUPLICATION"><picture><source media="(prefers-color-scheme: light)" srcset="assets/p-alertlens-light.svg" /><img width="49%" src="assets/p-alertlens-dark.svg" alt="AlertLens" /></picture></a>
+<a href="https://github.com/Aditya0105singh/CHAINIQ-supply-chain"><picture><source media="(prefers-color-scheme: light)" srcset="assets/p-chainiq-light.svg" /><img width="49%" src="assets/p-chainiq-dark.svg" alt="CHAINIQ" /></picture></a>
 </p>
 <p align="center">
-<a href="https://github.com/Aditya0105singh/Adaptive-RAG---knowledge-retrieval"><img width="49%" src="assets/adaptive-rag.svg" alt="Adaptive RAG" /></a>
-<a href="https://github.com/Aditya0105singh/CAUSALOCPM-NEW"><img width="49%" src="assets/causalocpm.svg" alt="CausalOCPM" /></a>
+<a href="https://github.com/Aditya0105singh/Adaptive-RAG---knowledge-retrieval"><picture><source media="(prefers-color-scheme: light)" srcset="assets/p-adaptive-rag-light.svg" /><img width="49%" src="assets/p-adaptive-rag-dark.svg" alt="Adaptive RAG" /></picture></a>
+<a href="https://github.com/Aditya0105singh/CAUSALOCPM-NEW"><picture><source media="(prefers-color-scheme: light)" srcset="assets/p-causalocpm-light.svg" /><img width="49%" src="assets/p-causalocpm-dark.svg" alt="CausalOCPM" /></picture></a>
 </p>
 <p align="center">
-<a href="https://github.com/Aditya0105singh/expense-manager-whatsapp-bot"><img width="49%" src="assets/expense-tracker.svg" alt="Conversational Expense Tracker" /></a>
-<a href="https://github.com/Aditya0105singh/skin-cancer--deep-learning"><img width="49%" src="assets/skin-lesion.svg" alt="Skin Lesion AI" /></a>
+<a href="https://github.com/Aditya0105singh/expense-manager-whatsapp-bot"><picture><source media="(prefers-color-scheme: light)" srcset="assets/p-expense-light.svg" /><img width="49%" src="assets/p-expense-dark.svg" alt="Conversational Expense Tracker" /></picture></a>
+<a href="https://github.com/Aditya0105singh/skin-cancer--deep-learning"><picture><source media="(prefers-color-scheme: light)" srcset="assets/p-skin-light.svg" /><img width="49%" src="assets/p-skin-dark.svg" alt="Skin Lesion Classification" /></picture></a>
 </p>
 
 <p align="center">
-<b>Live demos:</b>
+<sub>
+Live:
 <a href="https://hpe-hackathon-alert-correlation-ded-eta.vercel.app">AlertLens</a> ·
 <a href="https://chainiq-supply-chain-amber.vercel.app">CHAINIQ</a> ·
 <a href="https://adaptive-rag---knowledge-retrieval-3lzqznfonuduremjxvis7x.streamlit.app">Adaptive RAG</a> ·
 <a href="https://causalocpm-new.vercel.app">CausalOCPM</a>
-&nbsp;|&nbsp; <a href="https://github.com/Aditya0105singh?tab=repositories"><b>All repositories →</b></a>
+&nbsp;&nbsp;|&nbsp;&nbsp; <a href="https://github.com/Aditya0105singh?tab=repositories">All repositories →</a>
+</sub>
 </p>
 
----
+## Achievements
 
-## ⚡ Tech Stack
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/achievements-light.svg" /><img width="100%" src="assets/achievements-dark.svg" alt="1st Pixel to Product; 2nd HPE SYNERGY 2026; 2nd Runner-Up Ensylon AIOps 2026; 2nd MIT Research Conclave 2026; General Secretary, Student Research Forum; Student Excellence Award 4x" /></picture></p>
 
-<table>
-<tr>
-<td width="25%"><b>Languages & Frameworks</b></td>
-<td>
-<img src="https://skillicons.dev/icons?i=py,cpp,js,ts,fastapi,react,nextjs&theme=dark" /><br/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" />
-</td>
-</tr>
-<tr>
-<td><b>AI / ML</b></td>
-<td>
-<img src="https://skillicons.dev/icons?i=tensorflow,sklearn&theme=dark" /><br/>
-<img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white" />
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
-<img src="https://img.shields.io/badge/SHAP-FF0D57?style=flat-square" />
-<img src="https://img.shields.io/badge/Agentic_AI-7B2FF7?style=flat-square" />
-<img src="https://img.shields.io/badge/RAG-00D9FF?style=flat-square&logoColor=black" />
-<img src="https://img.shields.io/badge/NLP-2ea043?style=flat-square" />
-<img src="https://img.shields.io/badge/Deep_Learning-FF6F00?style=flat-square" />
-<img src="https://img.shields.io/badge/Explainable_AI-8957e5?style=flat-square" />
-</td>
-</tr>
-<tr>
-<td><b>Data & Visualization</b></td>
-<td>
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
-<img src="https://img.shields.io/badge/PM4Py-3B82F6?style=flat-square" />
-<img src="https://img.shields.io/badge/ETL_Pipelines-555555?style=flat-square" />
-</td>
-</tr>
-<tr>
-<td><b>Databases & Tools</b></td>
-<td>
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,docker,githubactions,vercel,git&theme=dark" /><br/>
-<img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square" />
-<img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black" />
-<img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" />
-</td>
-</tr>
-</table>
+<p align="center"><sub>Microsoft AI-900 · NPTEL Elite: Deep Learning (IIT Ropar), ML (IIT Madras) · Cisco NetAcad · SAP S/4HANA badges · 150+ LeetCode problems</sub></p>
 
----
+## Tech Stack
 
-## 📊 GitHub at a Glance
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg" /><img width="100%" src="assets/stack-dark.svg" alt="Tech stack" /></picture></p>
 
-<div align="center">
+## GitHub Activity
 
-<img width="100%" src="https://raw.githubusercontent.com/Aditya0105singh/Aditya0105singh/main/profile-summary-card-output/tokyonight/0-profile-details.svg" />
+<p align="center">
+<picture><source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Aditya0105singh&hide_border=true&background=ffffff&ring=0969da&fire=0969da&currStreakLabel=0969da&sideLabels=59636e&dates=59636e&currStreakNum=1f2328&sideNums=1f2328" /><img width="75%" src="https://streak-stats.demolab.com?user=Aditya0105singh&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=8b949e&dates=8b949e&currStreakNum=e6edf3&sideNums=e6edf3" alt="GitHub streak" /></picture>
+</p>
 
-<img width="49%" src="https://raw.githubusercontent.com/Aditya0105singh/Aditya0105singh/main/profile-summary-card-output/tokyonight/3-stats.svg" />
-<img width="49%" src="https://raw.githubusercontent.com/Aditya0105singh/Aditya0105singh/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" />
-
-<img width="80%" src="https://streak-stats.demolab.com?user=Aditya0105singh&hide_border=true&background=0d1117&ring=00d9ff&fire=00d9ff&currStreakLabel=00d9ff&sideLabels=c9d1d9&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff" />
-
+<p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aditya0105singh/Aditya0105singh/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Aditya0105singh/Aditya0105singh/output/github-snake.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Aditya0105singh/Aditya0105singh/output/github-snake-dark.svg" />
+  <img width="100%" alt="Contribution graph" src="https://raw.githubusercontent.com/Aditya0105singh/Aditya0105singh/output/github-snake-dark.svg" />
 </picture>
+</p>
 
-</div>
+## Connect
 
----
-
-## 🌐 Let's Connect
-
-<div align="center">
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge&logo=vercel&logoColor=black)](https://aditya-portfolio-kcsa.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aditya17-singh)
-[![Twitter](https://img.shields.io/badge/Twitter-%23000000.svg?style=for-the-badge&logo=X&logoColor=white)](https://x.com/AdityaSing95574)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adityasingh01517@gmail.com)
-
-</div>
+<p align="center">
+<a href="https://aditya-portfolio-kcsa.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-161b22?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/aditya17-singh"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://x.com/AdityaSing95574"><img src="https://img.shields.io/badge/X-161b22?style=for-the-badge&logo=x&logoColor=white" /></a>
+<a href="mailto:adityasingh01517@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" />
